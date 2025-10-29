@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.dad{
+  color: #202124;
+}
+
+@layer base {
+  body {
+    @apply bg-[#202124] text-zinc-200 overflow-x-hidden
+  }
+}
+
+@media only screen and (min-width: 1400px) { 
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #282c34;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #505868;
+    border-radius: 100rem;
+  }
+
+}
